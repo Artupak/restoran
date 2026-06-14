@@ -1,0 +1,115 @@
+@import './theme.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-slate-200;
+  }
+  
+  body {
+    @apply bg-gradient-to-b from-[#F7F8FA] to-white text-text font-sans antialiased;
+    font-family: var(--font-family);
+    line-height: 1.5;
+  }
+  
+  /* Selection color */
+  ::selection {
+    background-color: rgba(45, 108, 223, 0.2);
+    color: var(--primary);
+  }
+  
+  h1 {
+    @apply text-[32px] leading-[40px] font-semibold tracking-tight;
+  }
+  
+  h2 {
+    @apply text-[24px] leading-[32px] font-semibold tracking-tight;
+  }
+  
+  h3 {
+    @apply text-[18px] leading-[26px] font-semibold tracking-tight;
+  }
+  
+  p {
+    @apply text-base leading-6;
+  }
+  
+  small {
+    @apply text-sm leading-5;
+  }
+  
+  .micro {
+    @apply text-xs leading-4;
+  }
+  
+  /* Premium focus styles */
+  *:focus-visible {
+    @apply outline-none ring-2 ring-primary ring-offset-2 ring-offset-white;
+  }
+  
+  /* Premium scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-300 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-400;
+  }
+}
+
+@layer components {
+  /* Container standard */
+  .container-standard {
+    @apply max-w-6xl mx-auto px-4 md:px-6;
+  }
+  
+  /* Premium card base */
+  .card-base {
+    @apply rounded-2xl border border-slate-200 shadow-sm bg-surface;
+  }
+  
+  /* Premium hover effect */
+  .hover-lift {
+    @apply transition-all duration-200 hover:shadow-md hover:-translate-y-0.5;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  /* Shimmer effect for skeleton */
+  @keyframes shimmer {
+    0% {
+      background-position: -1000px 0;
+    }
+    100% {
+      background-position: 1000px 0;
+    }
+  }
+  
+  .animate-shimmer {
+    animation: shimmer 2s infinite linear;
+    background: linear-gradient(
+      to right,
+      #f1f5f9 0%,
+      #e2e8f0 20%,
+      #f1f5f9 40%,
+      #f1f5f9 100%
+    );
+    background-size: 1000px 100%;
+  }
+}
+

@@ -1,0 +1,134 @@
+[
+  {
+    "ad": "Margarita Pizza",
+    "kategori": "Ana Yemek",
+    "icerik": ["domates sos", "mozarella", "fesleğen"],
+    "alerjenler": ["laktoz", "gluten"],
+    "fiyat": 185.00,
+    "tat_profili": "tuzlu",
+    "kalori": 680,
+    "sure": 25,
+    "mevsim": "4 mevsim"
+  },
+  {
+    "ad": "Mercimek Çorbası",
+    "kategori": "Başlangıç",
+    "icerik": ["mercimek", "soğan", "havuç", "tuz"],
+    "alerjenler": [],
+    "fiyat": 75.00,
+    "tat_profili": "tuzlu",
+    "kalori": 220,
+    "sure": 30,
+    "mevsim": "kış"
+  },
+  {
+    "ad": "Fıstıklı Baklava",
+    "kategori": "Tatlı",
+    "icerik": ["fıstık", "şerbet", "yufka", "tereyağı"],
+    "alerjenler": ["fıstık", "gluten"],
+    "fiyat": 120.00,
+    "tat_profili": "tatlı",
+    "kalori": 450,
+    "sure": 15,
+    "mevsim": "4 mevsim"
+  },
+  {
+    "ad": "Mevsim Salata",
+    "kategori": "Başlangıç",
+    "icerik": ["marul", "havuç", "domates", "zeytinyağı"],
+    "alerjenler": [],
+    "fiyat": 65.00,
+    "tat_profili": "ekşi",
+    "kalori": 150,
+    "sure": 10,
+    "mevsim": "yaz"
+  },
+  {
+    "ad": "Soğuk Ayran",
+    "kategori": "İçecek",
+    "icerik": ["yoğurt", "su", "tuz"],
+    "alerjenler": ["laktoz"],
+    "fiyat": 30.00,
+    "tat_profili": "tuzlu",
+    "kalori": 80,
+    "sure": 2,
+    "mevsim": "yaz"
+  },
+  {
+    "ad": "Adana Kebap",
+    "kategori": "Ana Yemek",
+    "icerik": ["dana kıyma", "kuyruk yağı", "biber", "soğan", "lavash"],
+    "alerjenler": ["gluten"],
+    "fiyat": 250.00,
+    "tat_profili": "tuzlu",
+    "kalori": 750,
+    "sure": 35,
+    "mevsim": "4 mevsim"
+  },
+  {
+    "ad": "Künefe",
+    "kategori": "Tatlı",
+    "icerik": ["kadayıf", "peynir", "şerbet", "fıstık"],
+    "alerjenler": ["laktoz", "gluten", "fıstık"],
+    "fiyat": 140.00,
+    "tat_profili": "tatlı",
+    "kalori": 550,
+    "sure": 20,
+    "mevsim": "4 mevsim"
+  },
+  {
+    "ad": "Türk Kahvesi",
+    "kategori": "İçecek",
+    "icerik": ["kahve", "su"],
+    "alerjenler": [],
+    "fiyat": 45.00,
+    "tat_profili": "acı",
+    "kalori": 15,
+    "sure": 5,
+    "mevsim": "4 mevsim"
+  },
+  {
+    "ad": "Mantı",
+    "kategori": "Ana Yemek",
+    "icerik": ["kıyma", "yoğurt", "un", "tereyağı", "nane"],
+    "alerjenler": ["gluten", "laktoz"],
+    "fiyat": 165.00,
+    "tat_profili": "tuzlu",
+    "kalori": 520,
+    "sure": 45,
+    "mevsim": "kış"
+  },
+  {
+    "ad": "Çoban Salata",
+    "kategori": "Başlangıç",
+    "icerik": ["domates", "salatalık", "biber", "soğan", "zeytinyağı"],
+    "alerjenler": [],
+    "fiyat": 55.00,
+    "tat_profili": "ekşi",
+    "kalori": 120,
+    "sure": 8,
+    "mevsim": "yaz"
+  },
+  {
+    "ad": "Lahmacun",
+    "kategori": "Ana Yemek",
+    "icerik": ["kıyma", "soğan", "domates", "biber", "un"],
+    "alerjenler": ["gluten"],
+    "fiyat": 95.00,
+    "tat_profili": "tuzlu",
+    "kalori": 380,
+    "sure": 15,
+    "mevsim": "4 mevsim"
+  },
+  {
+    "ad": "Sütlaç",
+    "kategori": "Tatlı",
+    "icerik": ["süt", "pirinç", "şeker", "vanilya"],
+    "alerjenler": ["laktoz"],
+    "fiyat": 85.00,
+    "tat_profili": "tatlı",
+    "kalori": 320,
+    "sure": 30,
+    "mevsim": "4 mevsim"
+  }
+]
